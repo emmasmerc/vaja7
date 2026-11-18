@@ -9,5 +9,15 @@ namespace naloga1
     internal class Krog
     {
         private double r;
+
+        public Krog()
+        {
+            r = 1;
+        }
+
+        public Krog(double polmer)
+        {
+            r = polmer;
+        }
     }
 }
