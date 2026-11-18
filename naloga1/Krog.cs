@@ -19,5 +19,9 @@ namespace naloga1
         {
             r = polmer;
         }
+        public void NastaviPolmer(double polmer)
+        {
+            r = polmer;
+        }
     }
 }
