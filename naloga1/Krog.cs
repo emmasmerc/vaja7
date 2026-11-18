@@ -8,5 +8,6 @@ namespace naloga1
 {
     internal class Krog
     {
+        private double r;
     }
 }
