@@ -23,5 +23,14 @@ namespace naloga1
         {
             r = polmer;
         }
+        public double Obseg()
+        {
+            return 2 * Math.PI * r;
+        }
+
+        public double Ploscina()
+        {
+            return Math.PI * r * r;
+        }
     }
 }
